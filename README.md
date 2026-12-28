@@ -14,7 +14,7 @@
 <ol>
 <li><b>Pobierz</b> jeden plik: <code>EVERFLY-Instalator.exe</code> (przycisk wyżej).</li>
 <li><b>Uruchom go.</b> Windows może pokazać niebieskie ostrzeżenie, bo instalator nie ma płatnego podpisu. Kliknij <b>Więcej informacji</b>, potem <b>Uruchom mimo to</b>.</li>
-<li><b>Kliknij Zainstaluj.</b> Folder możesz zmienić. Na końcu zostaje skrót na pulpicie.</li>
+<li><b>Kliknij Zainstaluj.</b> Folder możesz zmienić. Skrót na pulpicie możesz odznaczyć.</li>
 <li><b>Zaktualizuj grę.</b> Instalator wgrywa wersję 0.8.4. Po uruchomieniu w menu pojawi się karta: kliknij <b>Aktualizuj</b>, potem <b>Uruchom ponownie</b>.</li>
 </ol>
 
@@ -56,12 +56,12 @@
 | **Cztery samoloty** | F-16C, F-35A, F-22A i Su-57, każdy z własnym kokpitem, dźwiękiem, radarem i obrazem w hełmie |
 | **Prawdziwy lot** | Model lotu F-16 na danych NASA z tunelu aerodynamicznego, przeciągnięcie, przeciążenia, wpływ ziemi, oceny za lądowanie |
 | **Warszawa** | Miasto dom po domu, Lotnisko Chopina, Wisła i ruch na ulicach |
-| **Pogoda** | Słońce, chmury, mgła, deszcz, śnieg i burze o każdej porze dnia, a w nocy noktowizja |
+| **Pogoda** | Słońce, chmury, mgła, deszcz, śnieg i burze o każdej porze dnia, a w nocy noktowizja. Własną pogodę ustawisz suwakami, z wiatrem do 100 m/s |
 | **Walka** | Działko, rakiety i bomby, radar, kamera celownicza, flary i ekran ostrzeżeń |
 | **Misje** | W powietrzu, na ziemi, niezwykłe i tylko z przyjaciółmi, do tego losowe misje i kampania |
 | **Tankowanie** | W powietrzu, za latającym tankowcem KC-135 |
 | **Awarie** | Silniki, hydraulika, radar i ekrany psują się osobno. Wróć do domu albo się katapultuj |
-| **Szkolenie** | Lot krok po kroku, który pokazuje przyciski na klawiaturze albo padzie PS5 |
+| **Szkolenie** | Dla kogoś, kto nigdy nie latał: 34 krótkie karty bez limitu czasu, a kiedy puścisz ster, prowadzi instruktor |
 
 <h2>Lot ze znajomymi</h2>
 <ol>
@@ -88,6 +88,15 @@
 Klawisze zmienisz w menu, na stronie **Sterowanie**. Pad DualSense podłącz **kablem**: przez Bluetooth nie działają osobne drgania w dłoniach ani głośniczek.
 
 <h2>Co nowego</h2>
+
+**0.9.0**
+- Szkolenie od nowa, dla początkujących
+- Hangar: osobna zakładka z modelami 3D samolotów i malowaniem
+- Pad w całym menu, z literami na ekranie
+- Własna pogoda: wiatr do 100 m/s, turbulencje, grubość chmur, wysokość mgły
+- F-35: mapa walki na ekranie i oznaczenia samolotów w hełmie
+- Lądowanie na trawie wybacza więcej
+- Grę uruchamia EVERFLY.exe
 
 **0.8.6**
 - Wspólny lot pokazuje osobny kod dla każdej sieci (Radmin VPN, Hamachi, dom)
