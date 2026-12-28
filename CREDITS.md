@@ -1,6 +1,6 @@
 # Podziękowania i licencje
 
-Kod EVERFLY: GNU GPL, wersja 2 lub nowsza (`LICENSE`). Gra jako całość (z modelem Su-57) jest rozpowszechniana na GNU GPL 3 (`LICENSE-GPL3.txt`). Rzeczy innych autorów mają własne licencje, wypisane niżej.
+Kod EVERFLY: GNU GPL, wersja 2 lub nowsza. Gra jako całość (z modelem Su-57) jest rozpowszechniana na GNU GPL 3 (`LICENSE`). Rzeczy innych autorów mają własne licencje, wypisane niżej.
 Licencje modeli sprawdzone u źródeł 22 grudnia 2026.
 
 - **F-16** (kadłub, kokpit, pilot, uzbrojenie, malowania): FlightGear F-16 Viper, Erik Hofman, Nikolai V. Chr.
@@ -104,7 +104,7 @@ Licencje modeli sprawdzone u źródeł 22 grudnia 2026.
 - **MiG-29**: FlightGear, https://github.com/FGMEMBERS/MiG-29, GNU GPL 2.0 (tak podaje jego README). **Su-27, R-27R i R-73**: yanes19
   i współautorzy, https://github.com/yanes19/SU-27SK, © Yanes Bechir 2016.
   README tego projektu mówi o GPL 3 lub nowszej, a dołączony plik licencji to GPL 2, dlatego są tu oba teksty
-  (`assets/wrogowie/LICENSE`, `LICENSE-GPL3`, `AUTORZY.txt`). Przed publicznym wydaniem gry warto zapytać autora, która obowiązuje.
+  (`assets/wrogowie/LICENSE`, `LICENSE-GPL3`, `AUTORZY.txt`).
   Przerobione skryptem `tools/samoloty.py`.
 - **Mapa Warszawy**: wysokości terenu, zdjęcia lotnicze, budynki 3D i BDOT10k: Główny Urząd Geodezji i Kartografii
   (geoportal.gov.pl, otwarte dane). Kolory i części budynków, lotnisko, mapa w grze, woda i lasy wokół miasta, domy, drogi i latarnie poza Warszawą: © autorzy OpenStreetMap, licencja ODbL
