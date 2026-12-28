@@ -18,6 +18,8 @@
 <li><b>Zaktualizuj grę.</b> Instalator wgrywa wersję 0.8.4. Po uruchomieniu w menu pojawi się karta: kliknij <b>Aktualizuj</b>, potem <b>Uruchom ponownie</b>.</li>
 </ol>
 
+<p align="center"><img src="obrazy/instalator.png" alt="Okno instalatora" width="620"></p>
+
 <h2>Wymagania</h2>
 <ul>
 <li>Windows 10 lub 11 (64-bit).</li>
@@ -25,8 +27,6 @@
 <li>Karta graficzna z obsługą Vulkan lub DirectX 12, najlepiej osobna. Minimalnych wymagań jeszcze nie zmierzyliśmy.</li>
 <li>Klawiatura z myszą albo pad. Najwięcej potrafi DualSense (PS5).</li>
 </ul>
-
-<p align="center"><img src="obrazy/instalator.png" alt="Okno instalatora" width="620"></p>
 
 <h2>W grze</h2>
 <table>
